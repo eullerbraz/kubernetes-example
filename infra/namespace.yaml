@@ -6,3 +6,9 @@ metadata:
 
 ---
 # Posso adicionar mais configurações de namespaces aqui
+
+apiVersion: v1
+kind: Namespace
+
+metadata:
+  name: argo-rollouts
